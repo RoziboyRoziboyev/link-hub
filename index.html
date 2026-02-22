@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,17 +11,20 @@
     <style>
         /* Custom CSS to supplement Tailwind and ensure specific design requirements */
         :root {
-            --bg-color: #0f172a; /* Dark background */
+            --bg-color: #0f172a;
+            /* Dark background */
             --glass-bg: rgba(255, 255, 255, 0.1);
             --glass-border: rgba(255, 255, 255, 0.2);
-            --neon-accent: #00f3ff; /* Cyan Neon */
-            --neon-secondary: #bc13fe; /* Purple Neon */
+            --neon-accent: #00f3ff;
+            /* Cyan Neon */
+            --neon-secondary: #bc13fe;
+            /* Purple Neon */
             --text-color: #e2e8f0;
         }
 
         body {
             background-color: var(--bg-color);
-            background-image: 
+            background-image:
                 radial-gradient(circle at 10% 20%, rgba(188, 19, 254, 0.15) 0%, transparent 40%),
                 radial-gradient(circle at 90% 80%, rgba(0, 243, 255, 0.15) 0%, transparent 40%);
             color: var(--text-color);
@@ -79,12 +83,10 @@
             left: -100%;
             width: 100%;
             height: 100%;
-            background: linear-gradient(
-                90deg,
-                transparent,
-                rgba(255, 255, 255, 0.2),
-                transparent
-            );
+            background: linear-gradient(90deg,
+                    transparent,
+                    rgba(255, 255, 255, 0.2),
+                    transparent);
             transition: 0.5s;
         }
 
@@ -132,14 +134,22 @@
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-20px); }
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
         }
 
         /* Responsive Container */
         .main-container {
             width: 100%;
-            max-width: 480px; /* Mobile-first constraint for link tree style */
+            max-width: 480px;
+            /* Mobile-first constraint for link tree style */
             padding: 2rem 1.5rem;
             display: flex;
             flex-direction: column;
@@ -149,6 +159,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <!-- Decorative Background Orbs -->
@@ -156,84 +167,100 @@
     <div class="bg-orb orb-2"></div>
 
     <main class="main-container">
-        
+
         <!-- Header Section -->
         <header class="flex flex-col items-center text-center gap-4">
             <div class="relative group">
                 <!-- Placeholder Profile Image -->
-                <img src="https://ui-avatars.com/api/?name=Your+Name&background=0D8ABC&color=fff&size=150" 
-                     alt="Profile Picture" 
-                     class="w-32 h-32 rounded-full object-cover profile-img cursor-pointer">
-                <div class="absolute inset-0 rounded-full bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-300"></div>
+                <img src="https://ui-avatars.com/api/?name=Roziboy+Roziboyev&background=0D8ABC&color=fff&size=150"
+                    alt="Ro'ziboy Ro'ziboyev" class="w-32 h-32 rounded-full object-cover profile-img cursor-pointer">
+                <div
+                    class="absolute inset-0 rounded-full bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-300">
+                </div>
             </div>
-            
+
             <div class="space-y-2">
                 <h1 class="text-3xl font-bold tracking-tight text-white drop-shadow-lg">
-                    Ismingiz <span class="text-[var(--neon-accent)]">Familiyangiz</span>
+                    Ro'ziboy <span class="text-[var(--neon-accent)]">Ro'ziboyev</span>
                 </h1>
                 <p class="text-gray-300 text-sm max-w-[80%] mx-auto font-light leading-relaxed">
-                    Senior Developer | UI/UX Enthusiast | Tech Blogger <br>
-                    <span class="text-[var(--neon-secondary)]">#CodingLife</span>
+                    Digital marketolog <br>
+                    <span class="text-[var(--neon-secondary)]">#Marketing</span>
                 </p>
             </div>
         </header>
 
         <!-- Links Section -->
         <section class="flex flex-col gap-4 w-full px-2">
-            
+
             <!-- Link 1: Portfolio -->
-            <a href="https://portfolio.example.com" target="_blank" class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
+            <a href="https://portfolio.example.com" target="_blank"
+                class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
                 <div class="flex items-center gap-4">
-                    <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[var(--neon-accent)] group-hover:text-black transition-colors duration-300">
+                    <span
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[var(--neon-accent)] group-hover:text-black transition-colors duration-300">
                         <i class="fa-solid fa-briefcase text-lg"></i>
                     </span>
                     <span class="font-medium text-lg tracking-wide">Portfolio</span>
                 </div>
-                <i class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                <i
+                    class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
             </a>
 
             <!-- Link 2: Blog -->
-            <a href="https://blog.example.com" target="_blank" class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
+            <a href="https://blog.example.com" target="_blank"
+                class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
                 <div class="flex items-center gap-4">
-                    <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[var(--neon-secondary)] group-hover:text-white transition-colors duration-300">
+                    <span
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[var(--neon-secondary)] group-hover:text-white transition-colors duration-300">
                         <i class="fa-solid fa-pen-nib text-lg"></i>
                     </span>
                     <span class="font-medium text-lg tracking-wide">Blog</span>
                 </div>
-                <i class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                <i
+                    class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
             </a>
 
             <!-- Link 3: Resume / CV -->
-            <a href="https://resume.example.com" target="_blank" class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
+            <a href="https://resume.example.com" target="_blank"
+                class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
                 <div class="flex items-center gap-4">
-                    <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-green-400 group-hover:text-black transition-colors duration-300">
+                    <span
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-green-400 group-hover:text-black transition-colors duration-300">
                         <i class="fa-solid fa-file-pdf text-lg"></i>
                     </span>
                     <span class="font-medium text-lg tracking-wide">Resume / CV</span>
                 </div>
-                <i class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                <i
+                    class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
             </a>
 
             <!-- Link 4: Social Media (generic or specific like GitHub) -->
-            <a href="https://github.com/yourusername" target="_blank" class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
+            <a href="https://github.com/RoziboyRoziboyev" target="_blank"
+                class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
                 <div class="flex items-center gap-4">
-                    <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-gray-200 group-hover:text-black transition-colors duration-300">
+                    <span
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-gray-200 group-hover:text-black transition-colors duration-300">
                         <i class="fa-brands fa-github text-xl"></i>
                     </span>
                     <span class="font-medium text-lg tracking-wide">GitHub Projects</span>
                 </div>
-                <i class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                <i
+                    class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
             </a>
 
             <!-- Link 5: Contact -->
-            <a href="mailto:contact@example.com" target="_blank" class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
+            <a href="mailto:roziboyroziboyev5@gmail.com" target="_blank"
+                class="link-btn glass-container rounded-xl p-4 flex items-center justify-between group no-underline text-white">
                 <div class="flex items-center gap-4">
-                    <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-red-400 group-hover:text-white transition-colors duration-300">
+                    <span
+                        class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-red-400 group-hover:text-white transition-colors duration-300">
                         <i class="fa-solid fa-envelope text-lg"></i>
                     </span>
                     <span class="font-medium text-lg tracking-wide">Contact Me</span>
                 </div>
-                <i class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
+                <i
+                    class="fa-solid fa-arrow-up-right-from-square opacity-50 group-hover:opacity-100 group-hover:translate-x-1 transition-all"></i>
             </a>
 
         </section>
@@ -246,16 +273,18 @@
                     <i class="fa-brands fa-telegram"></i>
                 </a>
                 <!-- Instagram -->
-                <a href="https://instagram.com/yourusername" target="_blank" class="social-icon text-2xl" aria-label="Instagram">
+                <a href="https://instagram.com/yourusername" target="_blank" class="social-icon text-2xl"
+                    aria-label="Instagram">
                     <i class="fa-brands fa-instagram"></i>
                 </a>
                 <!-- LinkedIn -->
-                <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-icon text-2xl" aria-label="LinkedIn">
+                <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-icon text-2xl"
+                    aria-label="LinkedIn">
                     <i class="fa-brands fa-linkedin-in"></i>
                 </a>
             </div>
             <p class="text-xs text-gray-500 font-light tracking-widest uppercase opacity-60">
-                © 2024 Your Personal Brand
+                © 2026 Ro'ziboy Ro'ziboyev
             </p>
         </footer>
 
@@ -265,13 +294,13 @@
     <script>
         // Example: Add a simple tilt effect to the profile image on mouse move
         const profileImg = document.querySelector('.profile-img');
-        
-        if(profileImg) {
+
+        if (profileImg) {
             profileImg.addEventListener('mousemove', (e) => {
                 const { left, top, width, height } = profileImg.getBoundingClientRect();
                 const x = (e.clientX - left) / width - 0.5;
                 const y = (e.clientY - top) / height - 0.5;
-                
+
                 profileImg.style.transform = `perspective(500px) rotateY(${x * 20}deg) rotateX(${-y * 20}deg) scale(1.05)`;
             });
 
@@ -281,4 +310,5 @@
         }
     </script>
 </body>
+
 </html>
